@@ -93,12 +93,12 @@ The finalization process is critical to the overall Release Process. Here are th
   - At any point the Sponsors may agree to retract the Issue and make no changes to the Working Release Branch. In this event, the process continues on, but the Sponsors have another opportunity to voice potential concerns in the following sub-step.
   - This sub-step is finished when all Issues to Resolve are either approved or retracted.
 - **Step 3c - Member Review:** 
-  - NOTE: This step will be skipped until the governance repo reaches Release 6. The first set of Releases have emerged from prior work and are being fast-tracked.
-  - Release 6 should replace the definition of this sub-step.
+  - NOTE: This step will be skipped until the governance repo reaches Release 10. The first set of Releases have emerged from prior work and are being fast-tracked.
+  - Release 10 should replace the definition of this sub-step.
 - **Step 3d - Second Resolutions:** ...
-  - NOTE: This step will be skipped until the governance repo reaches Release 6. The first set of Releases have emerged from prior work and are being fast-tracked.
-  - Release 6 should replace the definition of this sub-step.
-- **Step 3e - Final Review:** NOTE: This sub-step should be redefined in Release 6 to include the Members as well.
+  - NOTE: This step will be skipped until the governance repo reaches Release 10. The first set of Releases have emerged from prior work and are being fast-tracked.
+  - Release 10 should replace the definition of this sub-step.
+- **Step 3e - Final Review:** NOTE: This sub-step should be redefined in Release 10 to include the Members as well.
   - Stewards meet on one or more synchronous calls to walk through the outcome of all resolutions. These calls must be recorded and preserved indefinitely.
   - All Stewards must be present or must delegate their vote to another Steward.
   - During the call all resolutions are reviewed.
