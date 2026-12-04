@@ -8,7 +8,7 @@ Our governance repo is hosted on Github and managed using branches, pull request
 
 ## Release 5 
 
-Release Point: David Smolenski
+Release Point: Hank Holiday
 
 ### Checklist
 
