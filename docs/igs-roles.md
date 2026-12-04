@@ -40,7 +40,7 @@ The **Stewards** are all active members at the Steward level of membership. They
 
 ### Managing Steward
 
-The **Managing Steward** (also referred to as the "Managing Partner") is a single individual, specifically Hank Holiday (also referred to as the Meta Founder).
+The **Managing Steward** (who holds the title Executive Managing Steward) is a single individual, specifically Hank Holiday (also referred to as the Meta Founder).
 
 If the Managing Steward is incapacitated such that they are unable to fulfill their responsibilities effectively, or if the Managing Steward no longer wishes to serve in the role, a new Managing Steward may be appointed with the unanimous approval of all Stewards capable of participating. In that event, this doc must be updated with the new Managing Steward's name.
 
@@ -48,4 +48,4 @@ If the Managing Steward is incapacitated such that they are unable to fulfill th
 
 While the Collective is in Informal Governance Structure only the Signatories specified in this section are able to bind the collective legally.
 
-The Signatories are, specifically and exclusively: Hank Holiday (Q0001), Jay Kilian (Q0002), and Esteban Montero (Q0022).
+The Signatories are, specifically and exclusively: Hank Holiday (Q0001), Jay Kilian (Q0002), and Esteban Montero (Q0022). We refer to these Signatories as the Executive Stewards.
