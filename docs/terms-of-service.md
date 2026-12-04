@@ -14,6 +14,8 @@ This document is a living agreement that embodies the principles and shared goal
 
 ## **Section 2: Membership and Eligibility**
 
+In these Terms, a “Member” is a member of Quorum1 at any membership level (Network, Contributor, Foundation or Steward), as set out in our [Rules and Regulations](./rules-and-regs.md).
+
 To use the Services, you must:
 
 * Provide accurate, complete, and up-to-date information about yourself when required.  
