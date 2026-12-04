@@ -35,7 +35,7 @@ The initial qualifications for each level of membership are as follows:
    2. 3 Months+ of membership
    3. Has connected with all other Stewards
    4. Has made significant contributions to Quorum1
-   5. Sponsored by 3+ partners
+   5. Sponsored by 3+ Stewards
 
 ### Section 2.04: Membership Upgrades
 
@@ -51,7 +51,7 @@ A membership can be moved to "Inactive" status, either by request of the member,
  
 ### Section 2.07: Member Fees
  
-**Partner Fees.** Only Steward Members pay member fees. Steward Member fees are $550 paid annually.
+**Steward Fees.** Only Steward Members pay member fees. Steward Member fees are $550 paid annually.
  
 ### Section 2.08: Voluntary Withdrawal
  

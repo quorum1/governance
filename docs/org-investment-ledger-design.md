@@ -1,6 +1,6 @@
 # Org Investment Ledger Design
 
-_**Dependencies:** [Informal Governance Model Definition & Roles](./igs-roles.md), [Org Investment Ledger Governance Flow](../flows/org-investment-ledger-governance.md)_
+_**Dependencies:** [Informal Governance Structure Definition & Roles](./igs-roles.md), [Org Investment Ledger Governance Flow](../flows/org-investment-ledger-governance.md)_
 
 This doc is the formal [Org Investment Ledger Design](./glossary.md#org-investment-ledger-design) in alignment with the requirements of the [Financial Model](./glossary.md#financial-model).
 
@@ -21,7 +21,7 @@ In alignment with the Quorum1 Governance Repo meta governance process, changes t
 
 ## Allocation Model
 
-Investment outflows require the approval of the Ledger Manager and at least two additional Partners.
+Investment outflows require the approval of the Ledger Manager and at least two additional Stewards.
 
 ## Core Parameters
 
@@ -84,7 +84,7 @@ For naming purposes: 2020 is known as “year 0”, 2021 is known as “year 1�
 
 ### IR1: Legacy Investment Round
 
-**Round Organizers:** All Partners
+**Round Organizers:** All Stewards
 
 **Included Cohorts:** 2020, 2021, 2022, 2023
 
@@ -96,7 +96,7 @@ The actual execution of IR1 will begin soon after IR2 produces enough cash to in
 
 #### IR1: Informal Investment Guidelines
 
-**For year 0:** Only time rev tokens are being created for year, there will be no money rev tokens to allocate.
+**For year 0:** Only time rev tokens are being created for year 0; there will be no money rev tokens to allocate.
 
 **For year 1, 2, and 3:** A pass-through ledger will be created to manage the retroactive issuance of the rev tokens. The process used to allocate them should resemble this:
 
@@ -110,11 +110,11 @@ The actual execution of IR1 will begin soon after IR2 produces enough cash to in
 
 **For year 1, 2, and 3:** A pass-through ledger will be created to manage the retroactive issuance of the rev points. The rev points will be allocated amongst all individuals who were members during that year via a participatory retroactive valuation process agreed on by at least 60% of the members from that year who remain active members and are engaged enough to participate in the decision-making process.
 
-**For year 1 and year 2:** Member Q0005 will be awarded 750K rev points in each year (for a total of 1.5M rev points) as a replacement for the originally planned prime founder entitlement. Full details outlined in [Changes from Legacy Financial Model](#changes-from-legacy-financial-model).*
+**For year 1 and year 2:** Member Q0005 will be awarded 750K rev points in each year (for a total of 1.5M rev points) as a replacement for the originally planned prime founder entitlement. Full details outlined in [Changes from Legacy Financial Model](#changes-from-legacy-financial-model).
 
 ### IR2: Internal Seed Investment Round
 
-**Round Organizers:** Q001, Q0022, Q0055, Q0175
+**Round Organizers:** Q0001, Q0022, Q0055, Q0175
 
 **Included Cohorts:** 2024.money.informal, 2024.time
 
@@ -133,7 +133,7 @@ When possible the rewarding should be based on time tracked in Quorum1's time tr
 
 ### IR3: External Seed Investment Round
 
-**Round Organizers:** Q001, Q0022, Q0055, Q0175
+**Round Organizers:** Q0001, Q0022, Q0055, Q0175
 
 **Included Cohorts:** 2024.money.seed1, 2024.money.seed2, 2024.money.seed3, 2024.money.seed4, 2024.money.seed5
 
@@ -149,7 +149,7 @@ This round will not include any time investment.
 
 ### Time-vs-Money Split Rate (TVMSR) Guidelines
 
-The [TVMSR](./glossary.md#time-vs-money-split-rate) is decided by the Ledger Manager with input from the Partners.
+The [TVMSR](./glossary.md#time-vs-money-split-rate) is decided by the Ledger Manager with input from the Stewards.
 
 The TVMSR can be changed from payment to payment according to the needs of Quorum1. The goal, however, should be to maintain an average TVMSR of roughly 50/50.
 
@@ -181,7 +181,7 @@ In the event of the full liquidation of the Org Investment Ledger for any reason
 
 The legacy financial model (aka Financial Model v1) is the set of agreements which preceded Financial Model v2. It included a number of “mandatory revenue disbursements”, outlined in Section 7 of the Operating Agreement, which have been retired and replaced as part of this new design.
 
-This section outlines each of the retired structures and what replaces each of them. The replacement structures are all outlined in the [ Rev Token Cohorts](#rev-token-cohorts) section.
+This section outlines each of the retired structures and what replaces each of them. The replacement structures are all outlined in the [Rev Token Cohorts](#rev-token-cohorts) section.
 
 - **Meta Founder Revenue Share:**
     - **Financial Model v1:** 1% of gross revenue is paid to the meta founder for 20 years from initial incorporation.
@@ -193,7 +193,7 @@ This section outlines each of the retired structures and what replaces each of t
     - **Financial Model v2:** The prime founder program was ended after 12/31/2022 with only two members having achieved prime founder status: Members Q0005 and Q0001. Q0001 agreed to give up their place, thus there was only one prime founder: Q0005.
         - The year 1 and 2 rev point cohorts include a total of 1.5M rev points (split equally between the two years) to Q0005 to replace the legacy entitlement. This amount was arrived at by estimating the value of the legacy entitlement to be 3% of a 20% profit margin against $250M of potential cumulative 10 year revenue, or $1.5M.
         - It’s important to note that a number of other members made significant contributions and were on track to become prime founders before the program was ended. 
-        - The 1.5M rev points mentioned above are intended only to compensate Q0005 for winning the game as it was designed. However, all members will be compensated for their contributions via the participatory processes used to allocate the remaining rev options for years 1, 2, and 3. The total available rev points for those years could be as high as 90M, which will leave plenty of space for the ultimate allocation to be fair.
+        - The 1.5M rev points mentioned above are intended only to compensate Q0005 for winning the game as it was designed. However, all members will be compensated for their contributions via the participatory processes used to allocate the remaining rev points for years 1, 2, and 3. The total available rev points for those years could be as high as 90M, which will leave plenty of space for the ultimate allocation to be fair.
         - This program was ultimately discontinued because the incentivization structure was deemed to have been poorly designed. The fact that only one prime founder was formally recognized is not considered to be a completely fair outcome, but that is how the rules worked out.
 - **Initial Counsel Profit Share:**
     - **Financial Model v1:** 6.25% of gross profit is paid to initial legal counsel for 3 years from initial incorporation.
