@@ -16,7 +16,7 @@ The operational implementation of the Financial Model is referred to as the [Fin
 
 ## Key Dependencies
 
-- [Quorum1 Structure](./structure.md) defines structural terms and their relationships including [Org](./structure.md#the-org), [Foundation](./structure.md#the-org), and [Hosted Entities](./structure.md#hosted-entities).
+- [Quorum1 Structure](./structure.md) defines structural terms and their relationships including [Org](./structure.md#the-org), [Foundation](./structure.md#the-foundation), and [Hosted Entities](./structure.md#hosted-entities).
 - The [Gov Repo Glossary](./glossary.md) defines many of the special terms referenced in this doc, particularly parts of the [Financial Operations Plan](./glossary.md#financial-operations-plan).
 
 ---
@@ -25,7 +25,7 @@ The operational implementation of the Financial Model is referred to as the [Fin
 
 Ledgers are Quorum1’s financial accounts. Ledgers have inflows of money and rev points, can hold money and rev points, and have outflows of money and rev points. Ledgers can also award rev points.
 
-There are a fixed set of [Standard Ledgers](#standard-ledgers) set out in this document, but the full database of ledgers will evolve organically over time, supporting an emergent financial design for the quorum. 
+There is a fixed set of [Standard Ledgers](#standard-ledgers) set out in this document, but the full database of ledgers will evolve organically over time, supporting an emergent financial design for the quorum. 
 
 The ledger management infrastructure is maintained by Team Finance, including the management of the working database of all ledgers and the definition of the [Ledger Management Process](./glossary.md#ledger-management-process). Team Finance is also responsible for maintaining permanent audit trails of all ledgers, changes to ledgers, and ledger activity.
 
@@ -194,7 +194,7 @@ Ideally this ledger should target a balance sufficient to cover 2 to 3 months of
 
 ### Foundation Operations Ledger
 
-The foundation operations ledger is a pass-through ledger intended to pay for everything required to keep the Foundation Team running and to provide operating capital for ongoing maintenance and investment in continued innovation of the quorum platform. This ledger should be used to pay for Foundation Team salaries and contracts, and to allocate money to [Workstream Wallets](./glossary.md#workstream-wallets) to support maintenance and innovation of the systems managed by the Foundation Team. This ledger may also be used to fund any other efforts that are related to the support, maintenance, improvement, promotion, and improvement of Quorum1.
+The foundation operations ledger is a pass-through ledger intended to pay for everything required to keep the Foundation Team running and to provide operating capital for ongoing maintenance and investment in continued innovation of the quorum platform. This ledger should be used to pay for Foundation Team salaries and contracts, and to allocate money to [Workstream Wallets](./glossary.md#workstream-wallets) to support maintenance and innovation of the systems managed by the Foundation Team. This ledger may also be used to fund any other efforts that are related to the support, maintenance, improvement, and promotion of Quorum1.
 
 ### Org Investment Ledger
 
@@ -208,7 +208,7 @@ In the event of the full liquidation of the org investment ledger for any reason
 
 ### Org Bonus Ledger
 
-The org bonus ledger is a bonus ledger intended to fund Quorum1’s org incentivization program.  Quorum1’s org incentivization program should focus primarily on rewarding the sales, biz dev, marketing, and demand generation work needed to drive new paid project work. But the program may also reward efforts on critical initiatives that impact the entire quorum.
+The org bonus ledger is a bonus ledger intended to fund Quorum1’s org incentivization program. Quorum1’s org incentivization program should focus primarily on rewarding the sales, biz dev, marketing, and demand generation work needed to drive new paid project work. But the program may also reward efforts on critical initiatives that impact the entire quorum.
 
 ### Org Collaborative Ledger
 
@@ -240,7 +240,7 @@ All income must be categorized as a single income type. Payments which contain m
 
 - **Service** income comes from professional services work performed for clients.
 - **Product** income comes from fees charged for physical or virtual products, including “Software-as-a-Service” fees and other product subscription fees. For now we are far more likely to sell software products rather than hardware products.
-- **Investment** income (which is not considered “income” in the traditional sense, but which is an external inflow and thus “income” as defined in this document) comes from purchases of rev tokens as outlined in the [Investment](#investment)  section.
+- **Investment** income (which is not considered “income” in the traditional sense, but which is an external inflow and thus “income” as defined in this document) comes from purchases of rev tokens as outlined in the [Investment](#investment) section.
 - **Marketplace** income comes from money loaded into a quorum-operated marketplace. This income type is still experimental and, for now, will only come from payments between [Workstream Wallets](./glossary.md#workstream-wallets). Revenue may not be recognized until the money loaded into a wallet is actually transacted via the workstream.
 - **Other Income** which does not fit the above categories is processed and allocated ad hoc by Team Finance.
 
@@ -249,11 +249,11 @@ All income must be categorized as a single income type. Payments which contain m
 All receivable ledgers must include the following standard income allocations, as relevant:
 
 1. All income must allocate a required percentage to the **core ledger.** The required percentage is defined by the [Standard Income Allocation Table](./glossary.md#standard-income-allocation-table), part of the Financial Operations Plan.
-2. Income linked to a hosted entity must allocate a required percentage to its corresponding **hosted entity ledger**. The required percentage is defined by the hosted entity in accordance to its governance process.
+2. Income linked to a hosted entity must allocate a required percentage to its corresponding **hosted entity ledger**. The required percentage is defined by the hosted entity in accordance with its governance process.
 
 **Standard Income Allocation Table Format and Default Values:**
 
-The [Standard Income Allocation Table](./glossary.md#standard-income-allocation-table) is part of the Financial Operations Plan, not the Financial Model and may be changed without updating this doc. 
+The [Standard Income Allocation Table](./glossary.md#standard-income-allocation-table) is part of the Financial Operations Plan, not the Financial Model, and may be changed without updating this doc. 
 
 The standard income allocation table defines the required percentage of recognized income that must be allocated to the core ledger for each type of income based on various parameters, including whether the income is associated with a hosted entity and whether it uses the Quorum1 brand. 
 
@@ -274,7 +274,7 @@ In the interim period before an official standard income allocation table is fin
 |  | Yes | Alt-Branded | 5% |
 | Marketplace | N/A ² | N/A ² | 2% |
 
-¹ Projects operated under the Quorum1 brand and not associated with a hosted entity have a default core ledger allocation of 20%. But when led by partner members, they may optionally allocation a lower amount, as low as 15%.
+¹ Projects operated under the Quorum1 brand and not associated with a hosted entity have a default core ledger allocation of 20%. But when led by partner members, they may optionally allocate a lower amount, as low as 15%.
 
 ² Marketplace income is experimental for now and only pertains to transaction fees related to [Workstream Wallets](./glossary.md#workstream-wallets).
 
@@ -300,13 +300,13 @@ The income reconciliation process involves matching an incoming payment with a s
 
 Most quorum income is recognized as revenue immediately upon receipt. But receivable fulfillment ledgers are unique in that they do not recognize revenue until it is fulfilled as defined by the ledger’s project cost model. (More details on this ledger type: [Fulfillment Ledgers](#fulfillment-ledgers))
 
-Unfulfilled (and therefore unrecognized) revenue in a fulfillment ledger may be refunded in accordance to the [Refund Process](./glossary.md#refund-process).
+Unfulfilled (and therefore unrecognized) revenue in a fulfillment ledger may be refunded in accordance with the [Refund Process](./glossary.md#refund-process).
 
 ---
 
 # Outflows
 
-Outflows are money or rev points that flow out of a ledger as defined by the ledger’s allocation model. Each outflow has a single allocation target (where the money goes to).
+Outflows are money or rev points that flow out of a ledger as defined by the ledger’s allocation model. Each outflow has a single allocation target (where the money goes).
 
 There are two basic types of outflows: internal outflows and external outflows.
 
@@ -338,7 +338,7 @@ Vendor company outflows send money to vendors that have been registered accordin
 
 ### Rev Token Outflows
 
-Rev token outflows are only available to investment ledgers. These outflows send money to the ledger’s active rev token recipients. This process is outline in the [Investment](#investment) section. 
+Rev token outflows are only available to investment ledgers. These outflows send money to the ledger’s active rev token recipients. This process is outlined in the [Investment](#investment) section. 
 
 ---
 
@@ -362,14 +362,14 @@ These concepts are outlined in greater detail in later sections, but below is a 
 - **Types of Investment:**
     - **Time Investment:** The contribution of work, effort, or support to the quorum.
     - **Formal Money Investment:** Money invested in an investment round via formal investment
-    - **Informal Money Investment:** Ad-hoc investments in an investment round that are managed more fluidly
+    - **Informal Money Investment:** Ad-hoc investments in an investment round that are managed more fluidly.
 - **Rev Token Concepts:**
     - **Rev Token:** An owned asset which entitles the owner to receive rev token payments. Each rev token is linked to an investment ledger. Each rev token has a face value, a multiple, and a full value equal to the face value times the multiple.
     - **Rev Token Payments:** Revenue share income flows into an investment ledger and is passed through to active rev token recipients via regular rev token payments.
     - **Rev Token Cohort:** Groups of rev tokens within an investment ledger. There are two types: *Issuing* cohorts issue rev tokens and can be nested inside of *grouping* cohorts.
 - **Time Investment Concepts:**
     - **Time Investment Pool:** For investment ledgers only. A pool of issued rev tokens held by Quorum1 with the received payments powering the ledger’s rev point program.
-    - **Rev Point:** A reward mechanism for time investors which allows members to benefit financially in the future success of the quorum without the legal and tax implications of owning an asset.
+    - **Rev Point:** A reward mechanism for time investors which allows members to benefit financially from the future success of the quorum without the legal and tax implications of owning an asset.
     - **Rev Point Payments:** Rev token payments received by the rev tokens held in the ledger’s time investment pool are passed through to rev point holders via regular rev point payments.
     - **Rev Point Pool:** Each ledger (including non-investment ledgers) has a rev point pool which can hold unawarded rev points which are awarded to members who make contributions according to the ledger’s rev point plan.
 
@@ -398,7 +398,7 @@ Investment ledgers have the following outflows:
 
 ***² Rev token payments:** Rev share inflows are passed through to the active rev token recipients as outlined in the [Rev Token Payments](#rev-token-payments) section.*
 
-*³ **Rev token payments:** Time investment pool rev token payments are passed through to the rev point holders as outlined in the [Rev Point Payments](#rev-point-payments) section.*
+***³ Rev point payments:** Time investment pool rev token payments are passed through to the rev point holders as outlined in the [Rev Point Payments](#rev-point-payments) section.*
 
 ### Investment Ledger Implementation Details & Risk
 
@@ -462,7 +462,7 @@ Below are the [Required Properties of a Ledger](#required-properties-of-a-ledger
 - **Ledger Manager:** No differences.
 - **Ledger Type:** No differences.
 - **Ledger Allocation Model:** The allocation model of an investment ledger functions similarly to that of a reserve ledger.
-    - Investment ledgers have automatic rev token & rev pool payment outflows, but they do not have any pre-defined investment outflows.
+    - Investment ledgers have automatic rev token & rev point payment outflows, but they do not have any pre-defined investment outflows.
     - Instead, each transfer of cash out of an investment ledger must be approved according to an approval process defined in the allocation model. 
     - Note: The allocation model of an investment ledger only defines how outflows from the cash holdings are approved, it *does not* define how rev share inflows are allocated--that is defined by the [Investment Ledger Payment Algorithm](#investment-ledger-payment-algorithm).
 - **Ledger Status:**
@@ -480,7 +480,7 @@ Below are the [Required Properties of a Ledger](#required-properties-of-a-ledger
 These properties must also be specified in the investment ledger design.
 
 - **Core Parameters:** Every investment ledger has a set of core parameters which impose limits on its operations. Changes to these parameters have their own part of the ledger’s governance process.
-    - **Ledger Budget:** The upper limits for (1) the total full value and (2) the total face value of all outstanding rev tokens in the ledger, including unissued rev tokens. Once either of these limits are reached, no new rev tokens can be created.
+    - **Ledger Budget:** The upper limits for (1) the total full value and (2) the total face value of all outstanding rev tokens in the ledger, including unissued rev tokens. Once either of these limits is reached, no new rev tokens can be created.
     - **Min Multiple:** The lower limit for the multiple property of all rev tokens in the ledger. During a token downgrade, no token multiples will be decreased below this limit.
     - **Max Multiple Downgrade:** A percentage between 0% and 100% used during a token downgrade to prevent the multiple of any rev token from decreasing more than this amount from its originally issued multiple.
 
@@ -519,7 +519,7 @@ This section defines the standard investment ledger payment algorithm that is us
 
 The rev token payments are processed in alignment with the following algorithm / process:
 
-1. Before processing a round of rev token and rev point payments, the [TVMSR](#time-vs-money-split-rate) is defined in alignment with the **TVMSR Guidelines**. It is recommended is that the ledger manager determines the TVMSR and that they seek input from all relevant stakeholders, but the ledger design may define different guidelines.
+1. Before processing a round of rev token and rev point payments, the [TVMSR](#time-vs-money-split-rate) is defined in alignment with the **TVMSR Guidelines**. It is recommended that the ledger manager determines the TVMSR and that they seek input from all relevant stakeholders, but the ledger design may define different guidelines.
 2. The overall rev token payment is then split, based on the TVMSR, into two sub-payments: one for time rev tokens and another for money rev tokens.
 3. Within each sub-payment, a list of member payments is generated:
     1. The time rev token sub-payment is split across rev point holders based on the **Rev Point Payment Weighting**. Note that since all time rev tokens are held by Quorum1 on behalf of the members, the recipient for all time rev tokens is technically the same: Quorum1.
@@ -546,7 +546,7 @@ For example: A TVMSR of 60/40 means that 60% goes to time rev tokens and 40% goe
 
 ### Investment Ledger Governance Notes
 
-This section outlines provides guidance towards governance processes which are unique to investment ledgers and should be included in their designs.
+This section provides guidance on governance processes which are unique to investment ledgers and should be included in their designs.
 
 #### Token Downgrade Governance
 
@@ -567,7 +567,7 @@ As part of a token downgrade governance sub-section, the ledger governance proce
 
 ##### Rev Token Downgrade Example
 
-1. Let's say that a token downgrade applies a `0.6` downgrade factor to an investment ledger. This is the only token downgrade to this investment leger to date.
+1. Let's say that a token downgrade applies a `0.6` downgrade factor to an investment ledger. This is the only token downgrade to this investment ledger to date.
 2. Let's assume that before the downgrade a particular rev token (Rev Token A) had $10K face value, 40x multiple, and $400K full value
 3. After the downgrade Rev Token A would have a $10K face value, 24x multiple, and $240K full value. 
 4. Let's further assume that in the core parameters of the investment ledger the max multiple downgrade is 90% and the min multiple is 1x.
@@ -673,15 +673,13 @@ Rev points are not assets, but a member entitlement implemented as a simple set 
 
 Rev points are awarded to time investors for their contributions. In general the number of rev points awarded should be equal to the face value of the time investment multiplied by the rev token cohort’s multiple, but this math may differ when needed.
 
-Things to cover in this section:
-
 ### Rev Point Structure
 
 Rev points are linked to an investment ledger and are backed by the rev tokens in the ledger’s time investment pool. **One rev point is equal to $1 USD of full value of the rev tokens in the time investment pool.** The total number of rev points linked to an investment ledger will always equal the total full value of all the rev tokens in the investment ledger’s time investment pool.
 
 Each Quorum1 member has a **rev point balance** for each investment ledger. The rev point balance is an integer value indicating the number of rev points held by the member within that investment ledger. Each member also has a **transaction history** of all changes made to their rev point balance.
 
-In most cases, a member’s rev point balance goes up when they are awarded new rev points and goes down each time they receive a rev token payment. A full list of possible balance changing events is defined below.
+In most cases, a member’s rev point balance goes up when they are awarded new rev points and goes down each time they receive a rev point payment. A full list of possible balance changing events is defined below.
 
 ### Rev Point Balance Changes
 
@@ -726,24 +724,24 @@ The member rev point payment requirements and all other aspects of the rev point
     - All rev point payments must be made in compliance with all relevant laws and regulations.
 - **Retraction:**
     - Once awarded, rev points may only be retracted for the following specific reasons:
-        - (1) Inaccurate data used during the rev token awarding process
-        - or (2) an administrative error in the rev token awarding process.
-    - Rev points may never be retracted because the quorum has “changed its mind” about what the rev token awarding process should have been.
+        - (1) Inaccurate data used during the rev point awarding process
+        - or (2) an administrative error in the rev point awarding process.
+    - Rev points may never be retracted because the quorum has “changed its mind” about what the rev point awarding process should have been.
 - **Transfers:**
     - Members must be able to transfer rev points to other members. Members must be protected from fraud such that transfers can be reversed if fraudulent behavior is found to have occurred.
     - Rev points are not an owned asset and may not be formally sold, though the quorum may strive in the future to provide a method for members to exercise greater liquidity with their rev points.
 - **Major events:**
     - Upon the deactivation, suspension, or relinquishment of a Quorum1 member account (in accordance with Quorum1’s rules and policies), the member’s rev point balances are maintained for as long as they live, though rev point payments are paused while they are inactive. If at a future date the member becomes active again, the member’s rev point balances become immediately available.
     - Each member may specify another member as their designated beneficiary in the case of their death. Upon a member’s death, their rev point balance is transferred to their designated beneficiary. If no surviving beneficiary is designated, then the rev point balance is transferred to a shared ledger for the collective benefit of all members.
-    - A member’s balance may be adjusted if Quorum1 is instructed and required to to so by a governmental authority.
+    - A member’s balance may be adjusted if Quorum1 is instructed and required to do so by a governmental authority.
 
 ### Rev Point Implementation & Compliance
 
-The implementation of the rev token system must be legally compliant, technically reliable, auditable, secure, and transparent to members. It is particularly critical that the rev point implementation be compliant with the spirit and letter of tax regulations such that the awarding of rev points is not a form of income. The regular rev point payments should be structured as taxable independent contractor income.
+The implementation of the rev point system must be legally compliant, technically reliable, auditable, secure, and transparent to members. It is particularly critical that the rev point implementation be compliant with the spirit and letter of tax regulations such that the awarding of rev points is not a form of income. The regular rev point payments should be structured as taxable independent contractor income.
 
 The initial implementation will utilize traditional business systems and tools and the manual effort of the Foundation team. It is likely, but not mandatory, that the initial implementation will be built using [Workstream Wallets](./glossary.md#workstream-wallets).
 
-The improvement and increased automation of the rev point implementation will be a key priority for the Foundation. There is no immediate plan for utilizing blockchain in the rev point implementation, since liquidity and external audibility are not critical requirements. But the Foundation is free to consider a blockchain-based implementation if it is deemed to be beneficial.
+The improvement and increased automation of the rev point implementation will be a key priority for the Foundation. There is no immediate plan for utilizing blockchain in the rev point implementation, since liquidity and external auditability are not critical requirements. But the Foundation is free to consider a blockchain-based implementation if it is deemed to be beneficial.
 
 ### Rev Point Downgrades
 
