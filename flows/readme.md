@@ -2,7 +2,7 @@
 
 Each file in this folder defines a governance flow ("flow" for short). Flows define how different parts of the governance repo are changed. Collectively they are our "meta governance process" (the change management process for our governance design).
 
-Each flow has specific scope which is defined here, in this readme file.
+Each flow has a specific scope which is defined here, in this readme file.
 
 ## Flows & Scopes
 
