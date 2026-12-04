@@ -84,7 +84,7 @@ The finalization process is critical to the overall Release Process. Here are th
   - During the calls, potential issues are identified & approved via the following process:
     - Any Steward may flag an issue and they become the first Sponsor of that issue
     - If at least two other Stewards agree to Co-Sponsor the issue, it goes on the list of "Issues to Resolve"
-    - If fewer than three Stewards agree to Co-Sponsor the issue, then it goes on the list of "Other Issues" and will not be resolved in the first round of resolutions
+    - If fewer than two other Stewards agree to Co-Sponsor the issue, then it goes on the list of "Other Issues" and will not be resolved in the first round of resolutions
     - The MS may veto any issue, but they must do so during a Steward review call and allow for debate. At any point they may choose to retract a prior veto.
     - The Steward review is complete when all changes have been reviewed.
 - **Step 3b - First Resolutions:** 
