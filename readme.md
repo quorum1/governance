@@ -31,17 +31,7 @@ This is Release 5, the current working release.
 
 We are still in the process of porting our entire governance structure into this repo. Prior to June 2024 our governance structures have been managed in many different places. This repo is an effort to unify those pieces in order to increase transparency, streamline change management, and facilitate greater collaboration.
 
-**Roadmap:**
-- Short-Term:
-    - Build member SOW templates
-    - Finish building out member review process in Q-Git
-    - Consider re-architecting Q-Git structure to separate dev flow from release flow
-    - Improve the [Quorum1 Governance Repo Standards](./standards.md) doc
-    - Iterate the [Gov Repo Glossary](./docs/glossary.md)
-- Medium-Term:
-    - Begin work on formal governance framework
-    - Create other repo(s): Fin Ops, potentially others
-    - Work on set of modular, re-usable governance flows w/ templated roles
+**Roadmap:** see the [Roadmap](./roadmap.md), an informal, non-binding view of what we may work on next.
 
 ## Why is Quorum1's governance structure managed on Github?
 
