@@ -1,4 +1,4 @@
-# Financial Model v2.2.0
+# Financial Model v2.3.0
 
 This agreement defines how Quorum1 (also referred to as “the quorum”) handles money as a collective, specifically the money in the accounts held by Quorum1. Our goals are to ensure legal compliance, financial solvency, and operational reliability while making financial flows throughout the network as transparent as possible and supporting emergent innovation by directing significant amounts to participatory budget allocation.
 
@@ -172,7 +172,7 @@ For more information on investment ledgers refer to the [Investment Ledger Desig
 
 ## Standard Ledgers
 
-This section lists the set of standard ledgers that are mandatory and exist to serve key functions for operating and supporting Quorum1 holistically. These ledgers must always exist and are administered directly by Team Finance and managed either by the Managing Partners or by a foundation team appointed by Managing Partners. The ledger manager of each standard ledger is appointed by the team responsible for managing the ledger.
+This section lists the set of standard ledgers that are mandatory and exist to serve key functions for operating and supporting Quorum1 holistically. These ledgers must always exist and are administered directly by Team Finance and managed either by the Executive Stewards or by a foundation team appointed by the Executive Stewards. The ledger manager of each standard ledger is appointed by the team responsible for managing the ledger.
 
 The allocation models of each standard ledger are part of the Financial Operations Plan.
 
@@ -204,7 +204,7 @@ This ledger and the linked rev tokens and rev points are a critical part of Quor
 
 The org investment ledger design is maintained in the Quorum1 governance repo, alongside the Financial Model and many other docs. For more information refer to: [Org Investment Ledger Design](./glossary.md#org-investment-ledger-design).
 
-In the event of the full liquidation of the org investment ledger for any reason, all token holders must convert at the same discount rate, weighting, or liquidation preference.
+In the event of the full liquidation of the org investment ledger for any reason, all token holders must convert on the same terms, with the same weighting and liquidation preference.
 
 ### Org Bonus Ledger
 
@@ -364,7 +364,7 @@ These concepts are outlined in greater detail in later sections, but below is a 
     - **Formal Money Investment:** Money invested in an investment round via formal investment
     - **Informal Money Investment:** Ad-hoc investments in an investment round that are managed more fluidly
 - **Rev Token Concepts:**
-    - **Rev Token:** An owned asset which entitles the owner to receive rev token payments. Each rev token is linked to an investment ledger. Each rev token has a face value, a multiple, and a full value equal to the face value times the multiple.
+    - **Rev Token:** An owned, equity-like interest which entitles the owner to receive rev token payments. Each rev token is linked to an investment ledger. Each rev token has a face value, a multiple, and a full value equal to the face value times the multiple.
     - **Rev Token Payments:** Revenue share income flows into an investment ledger and is passed through to active rev token recipients via regular rev token payments.
     - **Rev Token Cohort:** Groups of rev tokens within an investment ledger. There are two types: *Issuing* cohorts issue rev tokens and can be nested inside of *grouping* cohorts.
 - **Time Investment Concepts:**
@@ -377,7 +377,7 @@ These concepts are outlined in greater detail in later sections, but below is a 
 
 All investment in the quorum is managed through investment ledgers (one of our [Ledger Types](#ledger-types)). An investment ledger is a special type of ledger which can receive investment inflows, create rev tokens and rev points, and share revenue passed from other ledgers back with active rev token recipients and rev point holders.
 
-The [Org Investment Ledger](#org-investment-ledger) is our standard investment ledger and must maintain ongoing continuity, but other investment ledgers may be created and changed over time according to the [Investment Ledger Management Process](./glossary.md#investment-ledger-management-process). Investment ledgers are necessarily complex, involving special legal contracts and, in some cases, custom technology to facilitate their ongoing operations. Each investment ledger may also present unique regulatory and compliance challenges. This means that rev share ledgers require the support and alignment of Team Finance, Team Legal, Team Ops, Team Build, and the Managing Partners.
+The [Org Investment Ledger](#org-investment-ledger) is our standard investment ledger and must maintain ongoing continuity, but other investment ledgers may be created and changed over time according to the [Investment Ledger Management Process](./glossary.md#investment-ledger-management-process). Investment ledgers are necessarily complex, involving special legal contracts and, in some cases, custom technology to facilitate their ongoing operations. Each investment ledger may also present unique regulatory and compliance challenges. This means that investment ledgers require the support and alignment of Team Finance, Team Legal, Team Ops, Team Build, and the Executive Stewards.
 
 The org investment ledger may be used to reward and incentivize investment in any part of Quorum1 or in areas deemed important by the quorum. Other investment ledgers will have their own design, limitations, and participation, defined by the members and leaders of each ledger.
 
@@ -385,8 +385,8 @@ The org investment ledger may be used to reward and incentivize investment in an
 
 Investment ledgers have the following inflows:
 
-- **Investment inflows¹** flows in from money investors and is exchanged for rev tokens. The received cash is held in the ledger and available for investment outflows.
-- **Rev share inflows** flow in from other ledgers and are used to pay back investors. The received cash automatically flows to rev token payments and rev point payments.
+- **Investment inflows¹** flow in from money investors and are exchanged for rev tokens. The received cash is held in the ledger and available for investment outflows.
+- **Rev share inflows** flow in from other ledgers and are shared with rev token recipients and rev point holders. The received cash automatically flows to rev token payments and rev point payments.
 
 Investment ledgers have the following outflows:
 
@@ -535,7 +535,7 @@ This algorithm requires the following key parameters, defined in the investment 
 
 The time-vs-money split rate (TVMSR) for an investment ledger may change from payment to payment as needed. The updates must comply with the time-vs-money split rate guidelines defined in the investment ledger design.
 
-The TVMSR process exists to (1) provide a tool for creating parity between time and money investors and (2) ensure that a large amount of investment of one type does not impact the repayment schedule of investors of the other type.
+The TVMSR process exists to (1) provide a tool for creating parity between time and money investors and (2) ensure that a large amount of investment of one type does not slow the payments received by investors of the other type.
 
 When communicating the value of a TVMSR the following format is used: `X/Y`, where:
 - `X` is the % going to time rev tokens
@@ -602,7 +602,7 @@ For an example to use as a starting point, refer to the [Org Investment Ledger D
 
 ## Rev Tokens
 
-Rev tokens are a type of debt instrument linked to a particular investment ledger, similar to a corporate bond with a fixed return multiple but a variable payback rate (and therefore a variable interest rate) and the additional risk of the multiple being downgraded in the future. 
+Rev tokens are an equity-like interest linked to a particular investment ledger: a share in that ledger's future revenue, up to a fixed return multiple, with payments that rise and fall with that revenue and the additional risk of the multiple being downgraded in the future. No return is guaranteed: how much a rev token receives, and how quickly, depends entirely on that revenue, and it may receive nothing. Only if the company enters bankruptcy or insolvency proceedings does any unpaid part of the token's face value (its purchase price) become a claim against the company; no part of the return above face value ever does.
 
 Rev tokens are an owned asset entitling the owner to a portion of the rev share inflows of the linked investment ledger until the total payments received reach a certain value. Quorum1 facilitates investment by issuing rev tokens to our investors. 
 
@@ -618,7 +618,7 @@ Below are some of the most important properties of a rev token.
 - **Multiple:** The factor applied to the face value to calculate the full value.
 - **Full Value:** Equal to the face value times the multiple.
 - **Received Value:** The sum total of all payments received by the token to date.
-- **Remaining Value:** The amount remaining to be received. Equal to the full value minus the received value.
+- **Remaining Value:** The most the token can still receive before it retires. Equal to the full value minus the received value.
 - **Type:** There are two types of rev tokens, corresponding to the two [Investment Types](#investment-types): money rev tokens and time rev tokens.
 - **Cliff:** The period of time, post-issuance, before the token begins receiving payments.
 - **Status:** Where the token is at in its lifecycle (Unissued, Inactive, Active, Retired).
