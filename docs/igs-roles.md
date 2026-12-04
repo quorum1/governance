@@ -6,7 +6,7 @@ This doc defines what Quorum1's Informal Governance Structure is, how it relates
 
 Quorum1 is currently operating in our "Informal Governance Structure" (IGS). 
 
-There is a deadline to adopt our "Formal Governance Structure" (FGS) by December 31, 2025. The FGS will be a major release building on the ideation and design work which has been happening since before Quorum1's founding. FGS will be highly participatory, highly stigmergic, and designed to facilitate the continuing innovation and evolution of Quorum1 well into the future.
+There is a deadline to adopt our "Formal Governance Structure" (FGS) by December 31, 2027. The FGS will be a major release building on the ideation and design work which has been happening since before Quorum1's founding. FGS will be highly participatory, highly stigmergic, and designed to facilitate the continuing innovation and evolution of Quorum1 well into the future.
 
 We have set a high bar for FGS and will utilize the diverse expertise and resources available to Quorum1 to create the best governance structure we possibly can. The quality of that work is key to our future success as an organization.
 
