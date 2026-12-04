@@ -42,7 +42,7 @@ When a token downgrade is present in a Release:
 
 A Failsafe Equity Conversion can only be triggered if:
 1. The implementation of rev tokens and/or rev points is deemed to be fundamentally infeasible.
-2. The triggering is approved by the Steward and at least 75% of Partners.
+2. The triggering is approved by the Managing Steward and at least 75% of Stewards.
 3. The triggering is approved along with a detailed execution plan that must align with the following parameters:
     1. A suitable Destination Legal Entity is identified that will have stock issued such that its final ownership percentages match the proportions established below.
     2. The Destination Legal Entity must only have a single class of stock:
