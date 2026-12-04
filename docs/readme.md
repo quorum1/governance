@@ -1,6 +1,6 @@
 # Quorum1 Governance Docs
 
-Each file in this folder defines a governance doc ("doc" for short). Docs can contain any type of information which is key to Quorum1's governance and which is important to manage with our highest level of rigor and transparency. These define important processes, agreements, structures, models, and workflows. Collectively they are our "governance design".
+Each file in this folder defines a governance doc ("doc" for short). Docs can contain any type of information which is key to Quorum1's governance and which is important to manage with our highest level of rigor and transparency. These docs define important processes, agreements, structures, models, and workflows. Collectively they are our "governance design".
 
 It's important to note that not all governance-related information should necessarily be housed in the governance repo. Some parts of our structure & process may need to be changed with a frequency and an agility which will be difficult to achieve in this repo. In those cases, other repos may be created with more fluid change management processes or things may be stored outside of a repo altogether.
 
