@@ -20,7 +20,7 @@ Please contact a representative of the Quorum1 Legal Team at legal@quorum.one if
 This section lays out the set of core commitments that define our culture and should therefore guide your conduct at Quorum1. This is not meant to be an exhaustive list.
 
 ### I. Follow and Comply with the Law
-While the law does not solely determine what actions are right and wrong, we are committed to following the law in the jurisdictions in which we operate. At Quorum1, we take our responsibility to comply with laws and regulations seriously. We must follow applicable laws, rules, and regulations at all times. We don’t expect everyone to know every aspect of every applicable law, each of us are responsible for understanding the major laws and regulations that apply to our work and to know when to ask for help.
+While the law does not solely determine what actions are right and wrong, we are committed to following the law in the jurisdictions in which we operate. At Quorum1, we take our responsibility to comply with laws and regulations seriously. We must follow applicable laws, rules, and regulations at all times. We don’t expect everyone to know every aspect of every applicable law, but each of us is responsible for understanding the major laws and regulations that apply to our work and to know when to ask for help.
 
 Each member of Quorum1 should develop their own sense of what to look out for; the items listed here are some areas of particular concern, but our commitment to comply with the law applies across the board.
 
@@ -28,7 +28,7 @@ Each member of Quorum1 should develop their own sense of what to look out for; t
 
 In connection to following and complying with the laws and regulations in the jurisdictions where we operate, Quorum1 members should also be mindful of the list of embargoed or restricted countries in the United States, similar laws and regulations of other countries, and restrictions related to Quorum1 partners and affiliates that restrict the sale of goods and services to certain territories. 
 
-At this moment, regardless of classification, the list of restricted areas include: Crimea, Luhansk or Donetsk regions, Republic of Cuba, Islamic Republic of Iran, Democratic People’s Republic of Korea, and the Syrian Arab Republic.
+At this moment, regardless of classification, the list of restricted areas includes any country or region subject to comprehensive U.S. sanctions.
 
 Quorum1 wants to be clear that it encourages humanitarian efforts and by no means intends to restrict our members’ efforts to help those in need. If you have questions or concerns related to the restrictions listed above in relation to humanitarian efforts, please contact the Stewards via stewards@quorum.one or other available channels.
 
@@ -38,7 +38,7 @@ Quorum1 wants to be clear that it encourages humanitarian efforts and by no mean
 
 Our clients and partners welcome us into trusted positions and grant us the privilege of partnering with them. We are committed to treating our clients and partners with the utmost respect and keeping their physical and information assets secure.
 
-#### B.  Follow Clients and Partners Rules and Regulations
+#### B.  Follow Clients’ and Partners’ Rules and Regulations
 
 We are also committed to following our clients’ and partners’ rules and regulations and using our talent, skills, and resources to support them in the fulfillment of their missions.
 
@@ -50,7 +50,7 @@ If we cannot reconcile differences between our work with a client or partner and
 
 ### III. Maintain a Safe and Productive Environment
 
-Operating by these values requires us to create and maintain a productive working environment. Consequently, we take care of each other, and we are proud of our work, our people, and our accomplishments. At Quorum1, we don’t put our own personal interests before those of the company, our co-workers, or our clients or partners.
+Operating by these values requires us to create and maintain a productive working environment. Consequently, we take care of each other, and we are proud of our work, our people, and our accomplishments. At Quorum1, we don’t put our own personal interests before those of Quorum1, our co-workers, or our clients or partners.
 
 #### A.   Cultivate a Safe Workplace
 
@@ -61,15 +61,15 @@ Quorum1 is committed to a supportive work environment that enables us to reach o
 
 Quorum1 does not tolerate any violence or threats of violence in the workplace. Verbal, online, and physical intimidation are strictly prohibited.
 
-The Stewards will promptly and thoroughly investigate any claim and take appropriate action where we find a claim has merit. To the extent possible, we will retain the confidentiality of those who report suspected or alleged violations of the harassment policy. Discipline for violation of this policy may include, but is not limited to, reprimand, suspension, or a membership ban. If the company determines that harassment or discrimination occurred, corrective action will be taken to effectively end the harassment. As necessary, Quorum1 may monitor any incident of harassment or discrimination to assure the inappropriate behavior has stopped.
+The Stewards will promptly and thoroughly investigate any claim and take appropriate action where we find a claim has merit. To the extent possible, we will retain the confidentiality of those who report suspected or alleged violations of the harassment policy. Discipline for violation of this policy may include, but is not limited to, reprimand, suspension, or a membership ban. If Quorum1 determines that harassment or discrimination occurred, corrective action will be taken to effectively end the harassment. As necessary, Quorum1 may monitor any incident of harassment or discrimination to assure the inappropriate behavior has stopped.
 
 Unlawful retaliation can be any action that could discourage someone from coming forward to make or support a discrimination or harassment claim. Adverse action need not be job-related or occur in the workplace to constitute unlawful retaliation (for example, threats of physical violence outside of work hours).
 
 Quorum1 prohibits retaliation against anyone who engages in "protected activity," which occurs when they have:
-  - Filed a formal complaint of discrimination or harassment either internally with the company or  externally with an administrative agency or a court of law
+  - Filed a formal complaint of discrimination or harassment either internally with Quorum1 or externally with an administrative agency or a court of law
   - Testified or assisted in an administrative or court proceeding involving discrimination or harassment.
   - Opposed discrimination or harassment by making a verbal or informal complaint to management or by informing a Steward of harassment.
-   - Complained that another employee, members, or contractor has been harassed/discriminated against; or encouraged a fellow employee, member, or contractor to report harassment or discrimination.
+  - Complained that another employee, member, or contractor has been harassed/discriminated against; or encouraged a fellow employee, member, or contractor to report harassment or discrimination.
 
 Quorum1's anti-retaliation provision is not intended to protect persons making intentionally false charges of discrimination or harassment.
 
@@ -77,10 +77,10 @@ Quorum1's anti-retaliation provision is not intended to protect persons making i
 
 We recognize that our individual perspectives are limited by life experiences. Consequently, we are committed to building diverse communities and fostering open and safe communication within our communities to create meaningful connection and an inclusive environment at Quorum1.
 
-Biases (both conscious and unconscious) can influence our decision-making abilities and lead to harmful outcomes for Quorum1, ourselves, and others. Quorum1 is working to create environments where the best ideas win. Whenever possible we strive for objective and metric based evaluation and to critically enage and improve those over time as we learn and grow. When appropriate we plan to provide training for employees, members, and contractors to address negative biases.
+Biases (both conscious and unconscious) can influence our decision-making abilities and lead to harmful outcomes for Quorum1, ourselves, and others. Quorum1 is working to create environments where the best ideas win. Whenever possible we strive for objective and metric based evaluation and to critically engage and improve those over time as we learn and grow. When appropriate we plan to provide training for employees, members, and contractors to address negative biases.
 
 #### C.   Promote Equal Opportunities
-At Quorum1, we seek to recruit and retain a diverse pool of members. We believe diveristy improves resilience and the outcomes of our work.
+At Quorum1, we seek to recruit and retain a diverse pool of members. We believe diversity improves resilience and the outcomes of our work.
 
 Quorum1 is an equal opportunity employer. Members and employees of the Quorum1 team are entitled to equal opportunity in the workplace without discrimination or harassment on the basis of race, color, religion, sex, sexual orientation, gender identity or expression, age, disability, marital status, citizenship, national origin, genetic information, or any other characteristic protected by law.
 
@@ -111,20 +111,21 @@ We understand that as Quorum1 grows, the number of clients and competitors incre
 Quorum1 encourages close bonds between colleagues and understands that some dating relationships are bound to result. If these relationships create a conflict of interest within a Quorum1 Foundation project, changes to the work relationship between the couple may be necessary.
 
 #### D.   Avoid Conflicts in Pursuing Outside Opportunities
-Business opportunities that arise in the course of work within a project within Quorum1 are subject to the ownership and IP guidlines defined by that project. 
+Business opportunities that arise in the course of work within a project within Quorum1 are subject to the ownership and IP guidelines defined by that project. 
 
 Quorum1 Foundation projects require a higher level of trust and transparency within the network.  Employment with a client, supplier, partner, or competitor of Quorum1, even if as a consultant or advisor or in an unpaid role, may sometimes create a conflict of interest. Members are allowed to take jobs with and maintain personal business relationships with direct competitors of Quorum1, but they must communicate these relationships to a Steward.
 
 #### E.   Avoid Conflicts in Receiving Gifts and Entertainment
-Quorum1 prohibits Foundation core project members from accepting significant gifts from client, suppliers, partners, or competitors. Meals and entertainment can be appropriate parts of business relationships. Larger gifts (valued at $150 or more), however, can create the appearance (or reality) of a conflict of interest, and cannot be accepted without approval from a Steward. Cash or equivalent gifts are prohibited.  If you are unsure whether you can accept a specific gift, please consult a Steward.
+Quorum1 prohibits Foundation core project members from accepting significant gifts from clients, suppliers, partners, or competitors. Meals and entertainment can be appropriate parts of business relationships. Larger gifts (valued at $150 or more), however, can create the appearance (or reality) of a conflict of interest, and cannot be accepted without approval from a Steward. Cash or equivalent gifts are prohibited.  If you are unsure whether you can accept a specific gift, please consult a Steward.
 
 ### V. Anti-Corruption, Bribery, and Kickbacks
 
 #### Bribery and Kickbacks
 Never resort to bribery, facilitation payments, kickbacks, or corrupt practices.
+
 Bribery is offering or giving anything of value in order to improperly influence the recipient’s actions. Examples can include cash, cash equivalents, gifts, entertainment, travel, lodging, charitable contributions, and offers of employment. Bribery is illegal in every jurisdiction in which Quorum1 does business; its consequences are severe, including jail sentences.
 
-A facilitation payment is a tip or small payment made to a government official in order to expedite a routine government action, such as issuing a permit or providing utility service. This is illegal in most jurisdictions and not allowed under the Global Anti-Corruption Policy.
+A facilitation payment is a tip or small payment made to a government official in order to expedite a routine government action, such as issuing a permit or providing utility service. This is illegal in most jurisdictions and not allowed under this Code.
 
 A kickback is the return of a sum paid (or due to be paid) as a reward for fostering a business arrangement. Accepting or offering a kickback violates this Code.
 
@@ -146,22 +147,22 @@ Financial integrity goes beyond accurate reporting; everyone at Quorum1 must hel
 ##### Spend Wisely
 Requests for reimbursements or expenditures on Quorum1’s behalf must be reasonable, directly related to Quorum1’s mission, and appropriately documented. Members must keep track of the business purpose and submit any required forms on time.
 
-##### Follow Contracts Processes
+##### Follow Contract Processes
 All vendor and supplier relationships require a signed contract. Only authorized signatories may sign any contract on behalf of Quorum1.
 
 #### C.   Maintain Confidentiality
 
 ##### Protect Information
-It is our responsibility to make sure that confidential information stays confidential. Unless explicitly authorized, do not disclose confidential information outside of Quorum1. If authorized to disclose, we must still be careful and distribute confidential information only on a “need to know” basis and under a valid Non-Disclosure Agreement.  Please review the applicable confidential information language in your existing employment agreement and reach out to the Stewards if you have any questions. 
+It is our responsibility to make sure that confidential information stays confidential. Unless explicitly authorized, do not disclose confidential information outside of Quorum1. If authorized to disclose, we must still be careful and distribute confidential information only on a “need to know” basis and under a valid Non-Disclosure Agreement.  Please review the applicable confidential information language in your member or contractor agreement and reach out to the Stewards if you have any questions. 
 
 ##### Earn the Trust of our Clients and Partners
 We absolutely must safeguard the confidential information entrusted to us by our clients and partners. We should strive to ensure that appropriate legal agreements are in place before accepting confidential information from other companies.
 
-##### Respect Competitors and Former Members
+##### Respect Competitors and Former Employers
 Quorum1 respects competing companies. We want to compete fairly, and so we categorically will not take advantage of confidential information belonging to a competitor or to the former employer of a fellow member.
 
 ##### “Protected Activities” Aren’t Prohibited
-Nothing in this Code limits or prohibits members from engaging for a lawful purpose in any “Protected Activity,” which means filing a charge or complaint, or otherwise communicating, cooperating, or participating, with any state, federal or other governmental agency with jurisdiction over Quorum1, including the Equal Employment Opportunity Commission and the National Labor Relations Board. Notwithstanding any other policies in this Code (or elsewhere), members don’t have to obtain authorization from Quorum1 before lawfully disclosing information to, or communicating with, such agencies, and members also do not need to advise Quorum1 as to any such disclosures or communications. But, in making any such disclosures or communications, members must take all reasonable precautions to prevent any unauthorized use or disclosure of any information that may constitute Quorum1 confidential information to anyone other than the relevant government agencies. Protected Activities don’t include the disclosure of any Company attorney-client privileged communications; any disclosure of this kind without Quorum1’s written consent is a violation of Quorum1’s policy.
+Nothing in this Code limits or prohibits members from engaging for a lawful purpose in any “Protected Activity,” which means filing a charge or complaint, or otherwise communicating, cooperating, or participating, with any state, federal or other governmental agency with jurisdiction over Quorum1, including the Equal Employment Opportunity Commission and the National Labor Relations Board. Notwithstanding any other policies in this Code (or elsewhere), members don’t have to obtain authorization from Quorum1 before lawfully disclosing information to, or communicating with, such agencies, and members also do not need to advise Quorum1 as to any such disclosures or communications. But, in making any such disclosures or communications, members must take all reasonable precautions to prevent any unauthorized use or disclosure of any information that may constitute Quorum1 confidential information to anyone other than the relevant government agencies. Protected Activities don’t include the disclosure of any Quorum1 attorney-client privileged communications; any disclosure of this kind without Quorum1’s written consent is a violation of Quorum1’s policy.
 
 #### D.   Protect our Assets
 Quorum1 respects the intellectual property rights of others and follows all requirements of open source licenses. Unauthorized use of intellectual property belonging to others could lead to criminal and civil penalties against you and Quorum1.
@@ -172,7 +173,7 @@ Quorum1’s network and network-connected hardware must be protected from any po
 ##### Protect Internal Personal Data
 Quorum1 collects and stores personal information for all members, but this data is kept secure, and access is restricted in accordance with internal policy and applicable laws. We must ensure that we treat the personal data of our members, visitors, contractors, and any other personal data under our direct control with the same care for privacy and security that we maintain for our clients’ and partners’ data.
 
-It is our intention to implement self-soverign identity and we are working to design and architect our systems and processes to allow for this in the future.
+It is our intention to implement self-sovereign identity and we are working to design and architect our systems and processes to allow for this in the future.
 
 ##### No Criminal Acts
 Immediately notify Quorum1’s Legal Quorum of any new investigations, especially those related to fraud, misrepresentations, bribery, corruption, tax evasion, sanctions violations, or similar activities which you may be part of or that you learn in connection to another member. These reports should be made directly to the Legal Quorum via legal@quorum.one.
