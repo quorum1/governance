@@ -46,7 +46,7 @@ The Foundation is led by the Managing Partners, a group of up to three members. 
 
 ## Hosted Entities
 
-The Platform also serves to host other “virtual” business entities which exist in order support entrepreneurial innovation and revenue generation. These Hosted Entities operate with a high degree of financial and creative autonomy and contribute financial support back to the Org and the Foundation.
+The Platform also serves to host other “virtual” business entities which exist in order to support entrepreneurial innovation and revenue generation. These Hosted Entities operate with a high degree of financial and creative autonomy and contribute financial support back to the Org and the Foundation.
 
 The types of hosted entities are listed below. The process for creating, changing, and retiring hosted entities is defined by the Foundation. Hosted entities will be established as separate legal entities as needed.
 
@@ -61,7 +61,7 @@ Each hosted entity is also considered a quorum, has a triad and a point, and is 
 
 - **Entity Ledger:** All hosted entities have their own ledgers, usually a pass-through ledger. The ledger is managed and governed as defined by the hosted entity.
 - **Brand:** A hosted entity is “Q1-branded” if it operates under the Quorum1 brand, or “alt-branded” if it operates under its own brand.
-- **Investment:** A hosted entity is said to be “investable” if it is able to receive investment. Investable entities must have their own rev share ledger.
+- **Investment:** A hosted entity is said to be “investable” if it is able to receive investment. Investable entities must have their own investment ledger.
 - **IP Bucket:** Some hosted entities have a collection of IP containing original inventions, ideas, processes, designs, copyrights, and patents.
 - **Ownership Agreement:** Some hosted entities have an agreement outlining the guidelines for how ownership will be allocated if the hosted entity is ever spun out into a separate legal entity.
 

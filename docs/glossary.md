@@ -24,7 +24,7 @@ The TVMSR process exists to (1) provide a tool for creating parity between time 
 
 The operational implementation of the [Financial Model](#financial-model) is referred to as the Financial Operations Plan. Any details that are not defined in the Financial Model can be defined in the Financial Operations Plan. The Financial Operations Plan is managed more fluidly than the Financial Model itself.
 
-At this time, the Financial Operations Plan is not fully defined in an readily accessible format. In the interim period during which the Financial Operations Plan is incomplete, any undocumented aspects of the plan will be clarified on an ad hoc basis by Team Finance.
+At this time, the Financial Operations Plan is not fully defined in a readily accessible format. In the interim period during which the Financial Operations Plan is incomplete, any undocumented aspects of the plan will be clarified on an ad hoc basis by Team Finance.
 
 This section contains specific definitions which will eventually be defined in the Financial Operations Plan.
 
@@ -116,7 +116,7 @@ This process defines how unfulfilled revenue in a fulfillment ledger may be refu
 
 ## Quorum1 Signatories
 
-While the quorum is in Informal Governance Structure only the Quorum1 Signatories are able to bind the quorum legally. The Signatories are defined in [Informal Governance Structure Definition & Roles](./igs-roles.md).
+While the Collective is in Informal Governance Structure, only the Quorum1 Signatories are able to bind the Collective legally. The Signatories are defined in [Informal Governance Structure Definition & Roles](./igs-roles.md).
 
 ## Workstream
 
