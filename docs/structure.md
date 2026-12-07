@@ -42,7 +42,7 @@ The Foundation is made up of executive-led teams which may change over time, but
 - Team Ops is responsible for Quorum1’s business and technical operations
 - Team Build is responsible for building and maintaining Quorum1’s core technology
 
-The Foundation is led by the Managing Partners, a group of up to three members. The Managing Partners are considered leaders and executives and hold executive authority over the Foundation, but ultimately serve at the behest of the Org as a whole.
+The Foundation is led by the [Executive Stewards](./igs-roles.md#signatory), headed by the Executive Managing Steward. The Executive Stewards are considered leaders and executives and hold executive authority over the Foundation, but ultimately serve at the behest of the Org as a whole.
 
 ## Hosted Entities
 
