@@ -18,7 +18,7 @@ The Org Investment Ledger Design is part of the gov repo: [/docs/org-investment-
 
 The time-vs-money split rate (TVMSR) for an investment ledger may change from payment to payment as needed. The updates must comply with the time-vs-money split rate guidelines defined in the investment ledger design.
 
-The TVMSR process exists to (1) provide a tool for creating parity between time and money investors and (2) ensure that a large amount of investment of one type does not impact the repayment schedule of investors of the other type.
+The TVMSR process exists to (1) provide a tool for creating parity between time and money investors and (2) ensure that a large amount of investment of one type does not slow the payments received by investors of the other type.
 
 # Financial Operations Plan
 

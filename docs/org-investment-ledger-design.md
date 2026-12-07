@@ -175,7 +175,7 @@ There have been no token downgrades.
 
 ## Ledger Liquidation Preferences
 
-In the event of the full liquidation of the Org Investment Ledger for any reason, all token holders must convert at the same discount rate, weighting, or liquidation preference.
+In the event of the full liquidation of the Org Investment Ledger for any reason, all token holders must convert on the same terms, with the same weighting and liquidation preference.
 
 ## Changes from Legacy Financial Model
 
