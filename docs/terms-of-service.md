@@ -4,7 +4,7 @@ Effective as of: Dec 13, 2024
 
 ## **Section 1: Introduction**
 
-These Terms of Service (“Terms”) govern your use of all Quorum1 services, including but not limited to the Q1 Network (“the Network”), applications, and tools (“Services”) provided by Quorum1 One, LLC, a democratically managed, member-owned collective incorporated in California (“the Collective,” “we,” “us,” or “our”). 
+These Terms of Service (“Terms”) govern your use of all Quorum1 services, including but not limited to the Q1 Network (“the Network”), applications, and tools (“Services”) provided by Quorum One, LLC, a democratically managed, member-owned collective incorporated in California (“the Collective,” “we,” “us,” or “our”). 
 
 By accessing or using any of our Services, you agree to comply with and be bound by these Terms. If you do not agree, you must not use the Services.
 

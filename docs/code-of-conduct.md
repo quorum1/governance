@@ -1,5 +1,5 @@
 # Quorum1 Member Code of Conduct
-*The following Code of Conduct (the “Code”) applies to all Quorum One (commonly referred to as “Quorum1”) members, subcontractors, and consultants.*
+*The following Code of Conduct (the “Code”) applies to all Quorum One, LLC (commonly referred to as “Quorum1”) members, subcontractors, and consultants.*
 
 ### WHAT IS THE PURPOSE OF THIS CODE? 
 This Code articulates a set of core commitments each Quorum1 member and Quorum1’s affiliates should uphold to do right for our clients and community. This document should empower you to do your best work and highlight areas of concern to be mindful of when conducting business.

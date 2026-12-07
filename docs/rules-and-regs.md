@@ -18,7 +18,7 @@ The Collective shall have four levels of membership:
 1. Network 
 2. Contributor
 3. Foundation
-4. Steward (the Owner Members of Quorum One LLC)
+4. Steward (the Owner Members of Quorum One, LLC)
  
 ### Section 2.02: Membership Qualifications
 
