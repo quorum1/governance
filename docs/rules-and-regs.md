@@ -27,8 +27,8 @@ Any person may become and remain a member of the Collective.
 ### Section 2.03: Membership Qualifications by Levels
 
 The initial qualifications for each level of membership are as follows:
-1. Network member: Must register and follow terms of service.
-2. Contributor member: Must sign the Quorum1 Community Member Agreement.
+1. Network member: Must register, accept the Terms of Service and sign the Quorum1 Community Member Agreement.
+2. Contributor member: Must also sign the Quorum1 Independent Contractor Agreement.
 3. Foundation member: Must have experience working on Foundation projects and verifiably learn about the Quorum Model.
 4. Steward Member:
    1. Understanding of Quorum Model & current org goals
