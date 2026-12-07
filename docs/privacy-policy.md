@@ -122,7 +122,7 @@ In the preceding 12 months, we have not sold any personal information.  In the p
 In the preceding 12 months, we have disclosed the following categories of personal information for a business purpose:
 
 * Identifiers (e.g., a real name, alias, postal address, unique personal identifier, online identifier, Internet Protocol address, email address, account name, social security number, driver's license number, passport number, or other similar identifiers)  
-* Information that identifies, relates to, describes, or is capable of being associated with, a particular individual, including, but not limited to, their name, address, telephone number, education, employment  
+* Information that identifies, relates to, describes, or is capable of being associated with, a particular individual, including, but not limited to, their name, address, telephone number, education, and employment  
 * Professional or employment-related information
 
 ### **Section 4.5: Signing In With Google**
@@ -218,7 +218,7 @@ We may use your personal information to send you updates (by email, text message
 
 We have a legitimate interest in processing your personal information for promotional purposes (see above “How and why we use your personal information”). This means we do not usually need your consent to send you promotional communications. However, where consent is needed, we will ask for this consent separately and clearly.
 
-We will always treat your personal information with the utmost respect and never sell it with other organizations outside of Quorum1 affiliates for marketing purposes.
+We will always treat your personal information with the utmost respect and never sell it to other organizations outside of Quorum1 affiliates for marketing purposes.
 
 You have the right to opt-out of receiving promotional communications at any time by:
 
@@ -307,7 +307,7 @@ We may change this privacy notice from time to time–when we do, we will inform
 
 ### **Section 8.2: How to Contact Us**
 
-Please contact us by post, email, or telephone if you have any questions about this privacy policy or the information we hold about you.
+Please contact us by email if you have any questions about this privacy policy or the information we hold about you.
 
 Our contact details are shown below:
 
