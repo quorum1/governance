@@ -1,24 +1,10 @@
-# Quorum1 Governance Repo - Release 5 [Work in Progress]
+# Quorum1 Governance Repo - Release 5
 
 This repo contains Quorum1's official governance processes and models. 
 
 Quorum1 is a professional collective. Our website is at: https://quorum.one
 
 Our governance repo is hosted on GitHub and managed using branches, pull requests, and other Git-based tools. The audit history of changes to this repo is considered part of Quorum1's public record.
-
-## Release 5 
-
-Release Point: Hank Holiday
-
-### Checklist
-
-- [ ] Updates to Org Investment Ledger Design
-- [ ] Updates to Financial Model
-- [ ] Updates to Operating Agreement
-- [ ] Replace IC Agreement with current Contributor Agreement
-- [ ] Replace Community Agreement with current version
-- [ ] Updates to q-git: minor typos and corrections
-- [ ] Review of all documents for typos/inconsistencies
 
 ## Structure of this Repo
 
@@ -27,7 +13,7 @@ Release Point: Hank Holiday
 
 ## Current Status of our Governance Repo
 
-This is Release 5, the current working release.
+This is Release 5, the current live release.
 
 We are still in the process of porting our entire governance structure into this repo. Prior to June 2024 our governance structures had been managed in many different places. This repo is an effort to unify those pieces in order to increase transparency, streamline change management, and facilitate greater collaboration.
 
