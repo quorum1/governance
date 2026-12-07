@@ -79,7 +79,7 @@ The Services may integrate or interact with third-party applications, such as Sl
 
 In the event of disputes or other issues, the Collective offers a structured approach to conflict resolution and sets boundaries to minimize liability.
 
-### **Section 9.1 Dispute Resolution**
+### **Section 9.1: Dispute Resolution**
 
 Members are encouraged to resolve disputes regarding Guilds, Projects, or other activities informally. If informal resolution fails, disputes may be escalated according to the Collective’s governance protocols.
 
@@ -99,7 +99,7 @@ Membership and access to the Services can be terminated by either the Member or 
 
 You may terminate your membership and access to the Services at any time.
 
-### **Section 11.2: By Quorum1**
+### **Section 11.2: By the Collective**
 
 The Collective reserves the right to suspend or terminate your account for:
 

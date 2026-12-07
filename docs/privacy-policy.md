@@ -69,7 +69,7 @@ Under data protection laws, we can only use your personal information if we have
 
 For EEA Data Subjects: The below list does not apply to special category personal information, which we will only process with your explicit consent.
 
-* To provide to you services.  
+* To provide services to you.  
 * To prevent and detect fraud against you or Quorum1.  
 * Conducting checks to verify identity, when required.  
 * Other processing necessary to comply with professional, legal, and regulatory obligations that apply to our business, e.g., under health and safety regulation or rules issued by our professional regulator.  
@@ -189,7 +189,7 @@ We will not retain your personal information for longer than necessary for the p
 * Right to Deletion  
   * Subject to certain exceptions set out below, on receipt of a verifiable request from you, we will:  
     * Delete your personal information from our records –and–  
-  * Direct third parties to whom the business has sold or shared your personal information to delete your personal information unless this proves impossible or involves disproportionate effort  
+    * Direct third parties to whom the business has sold or shared your personal information to delete your personal information unless this proves impossible or involves disproportionate effort  
 * Please note that we may not delete your personal information if it is reasonably necessary to:  
   * Complete the transaction for which the personal information was collected, fulfill the terms of a written warranty or product recall conducted in accordance with federal law, provide a good or service requested by you, or reasonably anticipated within the context of our ongoing business relationship with you, or otherwise perform a contract between you and us  
   * Help to ensure security and integrity to the extent the use of the consumer's personal information is reasonably necessary and proportionate for those purposes  
@@ -263,7 +263,7 @@ If you would like to exercise any of your rights as described in this Privacy Po
 
 * We are not obligated to make a data access or data portability disclosure if we cannot verify that the person making the request is the person about whom we collected information or is someone authorized to act on such person's behalf.
 
-* Any personal information we collect from you to verify your identity in connection with you request will be used solely for the purposes of verification.
+* Any personal information we collect from you to verify your identity in connection with your request will be used solely for the purposes of verification.
 
 #### **Section 7.3.1: EEA Data Subjects: Where Your Personal Information is Held.** 
 
@@ -287,7 +287,7 @@ These transfers are subject to special rules under European and UK data protecti
 
 The following countries to which we may transfer personal information have been assessed by the European Commission as providing an adequate level of protection for personal information: [https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions) Non-EEA countries do not have the same data protection laws as the United Kingdom and EEA. We will, however, ensure the transfer complies with data protection law and all personal information will be secure. Our standard practice is to use standard data protection contract clauses that have been approved by the European Commission. To review those clauses, please visit: [https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/new-standard-contractual-clauses-questions-and-answers-overview\_en](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/new-standard-contractual-clauses-questions-and-answers-overview_en) 
 
-If you would like further information, please contact (see “How To Contact Us” below).
+If you would like further information, please contact us (see “How To Contact Us” below).
 
 #### **Section 7.3.3: EEA Data Subjects: How to File a GDPR Complaint.** 
 
