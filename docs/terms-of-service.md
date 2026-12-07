@@ -1,4 +1,4 @@
-# **Quorum1 Terms of Service v1.0.0**
+# **Quorum1 Terms of Service v1.1.0**
 
 Effective as of: Dec 13, 2024
 
@@ -64,6 +64,20 @@ All content, branding, software, and other materials associated with the Service
 ## **Section 6: Privacy and Data Use**
 
 The Collective values your privacy and handles your data in accordance with our [Privacy Policy](./privacy-policy.md). By using the Services, you consent to the collection, use, and sharing of your data as described in the Privacy Policy.
+
+### **Section 6.1: Text Messages**
+
+If you give us a mobile number, we may text it:
+
+* Verification codes for that number.  
+* Texts from Guilds and Projects you follow, unless you turn them off in your settings.  
+* Replies to texts you send us.
+
+Message frequency varies. Message and data rates may apply. Reply HELP for help. Reply STOP at any time to stop receiving text messages.
+
+Agreeing to receive texts from Guilds and Projects is not a condition of membership.
+
+Section 4.6 of our [Privacy Policy](./privacy-policy.md) explains how we handle your mobile number.
 
 ## **Section 7: Payment and Compensation**
 
