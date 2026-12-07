@@ -602,7 +602,7 @@ For an example to use as a starting point, refer to the [Org Investment Ledger D
 
 ## Rev Tokens
 
-Rev tokens are an equity-like interest linked to a particular investment ledger: a share in that ledger's future revenue, up to a fixed return multiple, with payments that rise and fall with that revenue and the additional risk of the multiple being downgraded in the future. No return is guaranteed: how much a rev token receives, and how quickly, depends entirely on that revenue, and it may receive nothing. Only if the company enters bankruptcy or insolvency proceedings does any unpaid part of the token's face value (its purchase price) become a claim against the company; no part of the return above face value ever does.
+Rev tokens are an equity-like interest linked to a particular investment ledger: a share in that ledger's future revenue, up to a fixed return multiple, with payments that rise and fall with that revenue and the additional risk of the multiple being downgraded in the future. No return is guaranteed: how much a rev token receives, and how quickly, depends entirely on that revenue, and it may receive nothing. Only if Quorum1 enters bankruptcy or insolvency proceedings does any unpaid part of the token's face value (its purchase price) become a claim against Quorum1; no part of the return above face value ever does.
 
 Rev tokens are an owned asset entitling the owner to a portion of the rev share inflows of the linked investment ledger until the total payments received reach a certain value. Quorum1 facilitates investment by issuing rev tokens to our investors. 
 
