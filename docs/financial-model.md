@@ -33,7 +33,7 @@ The ledger management infrastructure is maintained by Team Finance, including th
 
 Below are the main properties of a ledger. Collectively, all of a ledger's properties are referred to as the "ledger design".
 
-- **Ledger Manager:** A single contributor or partner member who is responsible for interfacing with Team Finance and assisting with the management and administration of the ledger.
+- **Ledger Manager:** A single contributor or Steward member who is responsible for interfacing with Team Finance and assisting with the management and administration of the ledger.
 - **Ledger Type:** The available types and their features are defined in this document.
 - **Ledger Allocation Model:** Describes the ledger’s outflows.
 - **Ledger Status:** “Proposed”, “Active”, or “Retired”
@@ -212,7 +212,7 @@ The org bonus ledger is a bonus ledger intended to fund Quorum1’s org incentiv
 
 ### Org Collaborative Ledger
 
-The org collaborative ledger is a collaborative ledger intended to fund internal Quorum1 projects and new product development projects that are selected via periodic participatory budgeting processes involving all community, contributor, and partner members.
+The org collaborative ledger is a collaborative ledger intended to fund internal Quorum1 projects and new product development projects that are selected via periodic participatory budgeting processes involving all community, contributor, and Steward members.
 
 ---
 
@@ -274,7 +274,7 @@ In the interim period before an official standard income allocation table is fin
 |  | Yes | Alt-Branded | 5% |
 | Marketplace | N/A ² | N/A ² | 2% |
 
-¹ Projects operated under the Quorum1 brand and not associated with a hosted entity have a default core ledger allocation of 20%. But when led by partner members, they may optionally allocate a lower amount, as low as 15%.
+¹ Projects operated under the Quorum1 brand and not associated with a hosted entity have a default core ledger allocation of 20%. But when led by Steward members, they may optionally allocate a lower amount, as low as 15%.
 
 ² Marketplace income is experimental for now and only pertains to transaction fees related to [Workstream Wallets](./glossary.md#workstream-wallets).
 
@@ -330,7 +330,7 @@ External outflows are money that flows to allocation targets which are outside o
 
 ### Member Outflows
 
-Contributor and partner members are valid allocation targets based on their eligibility according to the [Member Payment Eligibility Process](./glossary.md#member-payment-eligibility-process). If members have joined the quorum via a corporate entity, then their payments are directed to their registered corporate entity.
+Contributor and Steward members are valid allocation targets based on their eligibility according to the [Member Payment Eligibility Process](./glossary.md#member-payment-eligibility-process). If members have joined the quorum via a corporate entity, then their payments are directed to their registered corporate entity.
 
 ### Vendor Company Outflows
 
@@ -449,7 +449,7 @@ All money investment is associated with a specific investment round.
 Money investment takes two forms:
 
 - **Formal investment** is money investment associated with a signed investment contract and subject to traditional diligence processes.
-- **Informal investment** is ad-hoc money investment which is managed more fluidly and does not involve formal diligence processes. Informal investment is restricted to partner members or highly trusted contributor members who meet the criteria established by Team Finance and Team Legal. Informal investment can be used for “cash calls” to cover expenses or other purposes.
+- **Informal investment** is ad-hoc money investment which is managed more fluidly and does not involve formal diligence processes. Informal investment is restricted to Steward members or highly trusted contributor members who meet the criteria established by Team Finance and Team Legal. Informal investment can be used for “cash calls” to cover expenses or other purposes.
 
 ## Investment Ledger Design
 
@@ -501,7 +501,7 @@ These properties must also be specified in the investment ledger design.
         - **Full Value:** The total full value of all rev tokens in the cohort.
 
 - **Investment Rounds:** A list of investment rounds, including for each:
-    - **Round Organizers:** A list of at least two partners who serve as the approvers for the round's design and the overall managers of the round. The organizers must come to full consensus in their decisions unless otherwise specified.
+    - **Round Organizers:** A list of at least two Stewards who serve as the approvers for the round's design and the overall managers of the round. The organizers must come to full consensus in their decisions unless otherwise specified.
     - **Included Cohorts:** Which rev token cohorts are available for issuing in the round.
     - **Informal Investment Guidelines:** If applicable, any guidelines around how informal investments should be managed and approved. By default, the round organizers are responsible for approving informal investments.
     - **Rev Point Plan:** Defines how the rev points are to be allocated, in alignment with the [Rev Point Pools & Plans](#rev-point-pools--plans) section.

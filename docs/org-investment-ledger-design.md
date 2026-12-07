@@ -21,7 +21,7 @@ In alignment with the Quorum1 Governance Repo meta governance process, changes t
 
 ## Allocation Model
 
-Investment outflows require the approval of the Ledger Manager and at least two additional Partners.
+Investment outflows require the approval of the Ledger Manager and at least two additional Stewards.
 
 ## Core Parameters
 
@@ -84,7 +84,7 @@ For naming purposes: 2020 is known as “year 0”, 2021 is known as “year 1�
 
 ### IR1: Legacy Investment Round
 
-**Round Organizers:** All Partners
+**Round Organizers:** All Stewards
 
 **Included Cohorts:** 2020, 2021, 2022, 2023
 
@@ -149,7 +149,7 @@ This round will not include any time investment.
 
 ### Time-vs-Money Split Rate (TVMSR) Guidelines
 
-The [TVMSR](./glossary.md#time-vs-money-split-rate) is decided by the Ledger Manager with input from the Partners.
+The [TVMSR](./glossary.md#time-vs-money-split-rate) is decided by the Ledger Manager with input from the Stewards.
 
 The TVMSR can be changed from payment to payment according to the needs of Quorum1. The goal, however, should be to maintain an average TVMSR of roughly 50/50.
 
