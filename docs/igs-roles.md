@@ -6,7 +6,7 @@ This doc defines what Quorum1's Informal Governance Structure is, how it relates
 
 Quorum1 is currently operating in our "Informal Governance Structure" (IGS). 
 
-There is a deadline to adopt our "Formal Governance Structure" (FGS) by December 31, 2025. The FGS will be a major release building on the ideation and design work which has been happening since before Quorum1's founding. FGS will be highly participatory, highly stigmergic, and designed to facilitate the continuing innovation and evolution of Quorum1 well into the future.
+There is a deadline to adopt our "Formal Governance Structure" (FGS) by December 31, 2027. The FGS will be a major release building on the ideation and design work which has been happening since before Quorum1's founding. FGS will be highly participatory, highly stigmergic, and designed to facilitate the continuing innovation and evolution of Quorum1 well into the future.
 
 We have set a high bar for FGS and will utilize the diverse expertise and resources available to Quorum1 to create the best governance structure we possibly can. The quality of that work is key to our future success as an organization.
 
@@ -40,7 +40,7 @@ The **Stewards** are all active members at the Steward level of membership. They
 
 ### Managing Steward
 
-The **Managing Steward** (also referred to as the "Managing Partner") is a single individual, specifically Hank Holiday (also referred to as the Meta Founder).
+The **Managing Steward** (who holds the title Executive Managing Steward) is a single individual, specifically Hank Holiday (also referred to as the Meta Founder).
 
 If the Managing Steward is incapacitated such that they are unable to fulfill their responsibilities effectively, or if the Managing Steward no longer wishes to serve in the role, a new Managing Steward may be appointed with the unanimous approval of all Stewards capable of participating. In that event, this doc must be updated with the new Managing Steward's name.
 
@@ -48,4 +48,4 @@ If the Managing Steward is incapacitated such that they are unable to fulfill th
 
 While the Collective is in Informal Governance Structure only the Signatories specified in this section are able to bind the collective legally.
 
-The Signatories are, specifically and exclusively: Hank Holiday (Q0001), Jay Kilian (Q0002), and Esteban Montero (Q0022).
+The Signatories are, specifically and exclusively: Hank Holiday (Q0001), Jay Kilian (Q0002), and Esteban Montero (Q0022). We refer to these Signatories as the Executive Stewards.

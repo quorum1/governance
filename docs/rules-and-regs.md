@@ -4,13 +4,13 @@
 
 ### Section 1.01: Name and Status
 
-The legal name of the organization is Quorum One, LLC (referred to in these Rules and Regulations as the “Collective"). The organization is commonly referred to as "Quorum1".
+The legal name of the organization is Quorum One, LLC (referred to in these Rules and Regulations as the “Collective”). The organization is commonly referred to as "Quorum1".
 
 ### Section 1.02: Nondiscrimination
 
 The Collective shall not arbitrarily discriminate on the basis of race, nationality, religion, age, gender, sexual orientation, disability, political affiliation, or otherwise.
 
-## Section 2. Membership
+## Section 2: Membership
 
 ### Section 2.01: Membership Levels
 
@@ -18,24 +18,24 @@ The Collective shall have four levels of membership:
 1. Network 
 2. Contributor
 3. Foundation
-4. Steward (the Owner Members of Quorum One LLC)
+4. Steward (the Owner Members of Quorum One, LLC)
  
 ### Section 2.02: Membership Qualifications
 
-Any person may become and remain a member of this Organization.
+Any person may become and remain a member of the Collective.
 
 ### Section 2.03: Membership Qualifications by Levels
 
 The initial qualifications for each level of membership are as follows:
-1. Network member: Must register and follow terms of service.
-2. Contributor member: Must sign the Quorum1 Community Member Agreement.
+1. Network member: Must register, accept the Terms of Service and sign the Quorum1 Community Member Agreement.
+2. Contributor member: Must also sign the Quorum1 Independent Contractor Agreement.
 3. Foundation member: Must have experience working on Foundation projects and verifiably learn about the Quorum Model.
 4. Steward Member:
    1. Understanding of Quorum Model & current org goals
    2. 3 Months+ of membership
    3. Has connected with all other Stewards
    4. Has made significant contributions to Quorum1
-   5. Sponsored by 3+ partners
+   5. Sponsored by 3+ Stewards
 
 ### Section 2.04: Membership Upgrades
 
@@ -51,7 +51,7 @@ A membership can be moved to "Inactive" status, either by request of the member,
  
 ### Section 2.07: Member Fees
  
-**Partner Fees.** Only Steward Members pay member fees. Steward Member fees are $550 paid annually.
+**Steward Fees.** Only Steward Members pay member fees. Steward Member fees are $550 paid annually.
  
 ### Section 2.08: Voluntary Withdrawal
  
@@ -67,7 +67,7 @@ The org structure is defined here: [Quorum1 Structure](./structure.md).
 
 ## Section 5: Contract Signatory Authority
 
-While the Collective is in Informal Governance Structure only the [Quorum1 Signatories](./glossary.md#quorum1-signatories) are able to bind the Collective legally.
+While the Collective is in Informal Governance Structure, only the [Quorum1 Signatories](./glossary.md#quorum1-signatories) are able to bind the Collective legally.
 
 ## Section 6: Financial Model
 

@@ -1,6 +1,6 @@
 # Org Investment Ledger Governance Flow
 
-_**Dependencies:** [Informal Governance Model Definition & Roles](./igs-roles.md), [Q-Git Governance Change Flow](./q-git.md)_
+_**Dependencies:** [Informal Governance Structure Definition & Roles](../docs/igs-roles.md), [Q-Git Governance Change Flow](./q-git.md)_
 
 This flow defines the process for making changes to the [Org Investment Ledger Design](../docs/glossary.md#org-investment-ledger-design) in alignment with the requirements of the [Financial Model](../docs/glossary.md#financial-model).
 
@@ -35,14 +35,14 @@ A token downgrade is approved via the amended Q-Git change management flow defin
 #### Special Review Requirements
 
 When a token downgrade is present in a Release:
-1. The gap between the start of Step 3c (Member Review) and the start of Step 3f (Partner Approval) must be a minimum of 45 days.
+1. The gap between the start of Step 3c (Member Review) and the start of Step 3f (Steward Approval) must be a minimum of 45 days.
 2. All money investors should be notified per their duly stated preferences upon the start of Step 3c (Member Review).
 
 ## Failsafe Equity Conversion
 
 A Failsafe Equity Conversion can only be triggered if:
 1. The implementation of rev tokens and/or rev points is deemed to be fundamentally infeasible.
-2. The triggering is approved by the Steward and at least 75% of Partners.
+2. The triggering is approved by the Managing Steward and at least 75% of Stewards.
 3. The triggering is approved along with a detailed execution plan that must align with the following parameters:
     1. A suitable Destination Legal Entity is identified that will have stock issued such that its final ownership percentages match the proportions established below.
     2. The Destination Legal Entity must only have a single class of stock:

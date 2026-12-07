@@ -1,10 +1,10 @@
-# **Quorum1 Terms of Service v1.0.0**
+# **Quorum1 Terms of Service v1.1.0**
 
 Effective as of: Dec 13, 2024
 
 ## **Section 1: Introduction**
 
-These Terms of Service (“Terms”) govern your use of all Quorum1 services, including but not limited to the Q1 Network (“the Network”), applications, and tools (“Services”) provided by Quorum1 One, LLC, a democratically managed, member-owned collective incorporated in California (“the Collective,” “we,” “us,” or “our”). 
+These Terms of Service (“Terms”) govern your use of all Quorum1 services, including but not limited to the Q1 Network (“the Network”), applications, and tools (“Services”) provided by Quorum One, LLC, a democratically managed, member-owned collective incorporated in California (“the Collective,” “we,” “us,” or “our”). 
 
 By accessing or using any of our Services, you agree to comply with and be bound by these Terms. If you do not agree, you must not use the Services.
 
@@ -13,6 +13,8 @@ These Terms incorporate our [Privacy Policy](./privacy-policy.md) and [Code of C
 This document is a living agreement that embodies the principles and shared goals of the Quorum1 community.
 
 ## **Section 2: Membership and Eligibility**
+
+In these Terms, a “Member” is a member of Quorum1 at any membership level (Network, Contributor, Foundation or Steward), as set out in our [Rules and Regulations](./rules-and-regs.md).
 
 To use the Services, you must:
 
@@ -65,6 +67,20 @@ All content, branding, software, and other materials associated with the Service
 
 The Collective values your privacy and handles your data in accordance with our [Privacy Policy](./privacy-policy.md). By using the Services, you consent to the collection, use, and sharing of your data as described in the Privacy Policy.
 
+### **Section 6.1: Text Messages**
+
+If you give us a mobile number, we may text it:
+
+* Verification codes for that number.  
+* Texts from Guilds and Projects you follow, unless you turn them off in your settings.  
+* Replies to texts you send us.
+
+Message frequency varies. Message and data rates may apply. Reply HELP for help. Reply STOP at any time to stop receiving text messages.
+
+Agreeing to receive texts from Guilds and Projects is not a condition of membership.
+
+Section 4.6 of our [Privacy Policy](./privacy-policy.md) explains how we handle your mobile number.
+
 ## **Section 7: Payment and Compensation**
 
 Participation in certain Projects may involve financial or non-financial compensation. Payment terms, methods, and expectations will be detailed in each Project’s specific agreement.
@@ -79,7 +95,7 @@ The Services may integrate or interact with third-party applications, such as Sl
 
 In the event of disputes or other issues, the Collective offers a structured approach to conflict resolution and sets boundaries to minimize liability.
 
-### **Section 9.1 Dispute Resolution**
+### **Section 9.1: Dispute Resolution**
 
 Members are encouraged to resolve disputes regarding Guilds, Projects, or other activities informally. If informal resolution fails, disputes may be escalated according to the Collective’s governance protocols.
 
@@ -99,7 +115,7 @@ Membership and access to the Services can be terminated by either the Member or 
 
 You may terminate your membership and access to the Services at any time.
 
-### **Section 11.2: By Quorum1**
+### **Section 11.2: By the Collective**
 
 The Collective reserves the right to suspend or terminate your account for:
 

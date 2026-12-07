@@ -18,13 +18,13 @@ The Org Investment Ledger Design is part of the gov repo: [/docs/org-investment-
 
 The time-vs-money split rate (TVMSR) for an investment ledger may change from payment to payment as needed. The updates must comply with the time-vs-money split rate guidelines defined in the investment ledger design.
 
-The TVMSR process exists to (1) provide a tool for creating parity between time and money investors and (2) ensure that a large amount of investment of one type does not impact the repayment schedule of investors of the other type.
+The TVMSR process exists to (1) provide a tool for creating parity between time and money investors and (2) ensure that a large amount of investment of one type does not slow the payments received by investors of the other type.
 
 # Financial Operations Plan
 
 The operational implementation of the [Financial Model](#financial-model) is referred to as the Financial Operations Plan. Any details that are not defined in the Financial Model can be defined in the Financial Operations Plan. The Financial Operations Plan is managed more fluidly than the Financial Model itself.
 
-At this time, the Financial Operations Plan is not fully defined in an readily accessible format. In the interim period during which the Financial Operations Plan is incomplete, any undocumented aspects of the plan will be clarified on an ad hoc basis by Team Finance.
+At this time, the Financial Operations Plan is not fully defined in a readily accessible format. In the interim period during which the Financial Operations Plan is incomplete, any undocumented aspects of the plan will be clarified on an ad hoc basis by Team Finance.
 
 This section contains specific definitions which will eventually be defined in the Financial Operations Plan.
 
@@ -98,7 +98,7 @@ This process defines how money investors are onboarded, off-boarded, what requir
 
 This process is important to ensure that the quorum has collected appropriate financial information and ensured that we are not restricted from sending a particular member money for some reason.
 
-In order for a ledger to directly target a member for outflow allocation, the member has to have signed a formal agreement with Quorum1. If members have joined the quorum via a corporate entity, then their payments are directed to their registered corporate entity. Some members may be restricted from direct allocation if there are legal or regulatory restrictions that apply to them.
+In order for a ledger to directly target a member for outflow allocation, the member must have signed a formal agreement with Quorum1. If members have joined the quorum via a corporate entity, then their payments are directed to their registered corporate entity. Some members may be restricted from direct allocation if there are legal or regulatory restrictions that apply to them.
 
 ## Rev Token Ownership Processes
 
@@ -116,11 +116,11 @@ This process defines how unfulfilled revenue in a fulfillment ledger may be refu
 
 ## Quorum1 Signatories
 
-While the Collective is in Informal Governance Structure only the Quorum1 Signatories are able to bind the Collective legally. The Signatories are defined in [Informal Governance Structure Definition & Roles](./igs-roles.md).
+While the Collective is in Informal Governance Structure, only the Quorum1 Signatories are able to bind the Collective legally. The Signatories are defined in [Informal Governance Structure Definition & Roles](./igs-roles.md).
 
 ## Workstream
 
-The Workstream is a system that Quorum1 uses to manage requests, tasks, and facilitate collaboration. Workstream reqs (short for “requests”) are discrete work units or tasks. Each req belongs to a stream (the primary organizational structure within the Workstream). The Workstream is a custom app designed and built by the quorum to facilitate collaboration \while maximizing visibility and discoverability of work items across the organization. The Workstream is a critical part of Quorum1’s operational infrastructure.
+The Workstream is a system that Quorum1 uses to manage requests, tasks, and facilitate collaboration. Workstream reqs (short for “requests”) are discrete work units or tasks. Each req belongs to a stream (the primary organizational structure within the Workstream). The Workstream is a custom app designed and built by the quorum to facilitate collaboration while maximizing visibility and discoverability of work items across the organization. The Workstream is a critical part of Quorum1’s operational infrastructure.
 
 ## Workstream Wallets
 
@@ -136,7 +136,7 @@ A compensated req requires extra verification before completion. If the req is c
 
 ## Time Tracking System
 
-Our time tracking system is a critical part of the quorum’s operational infrastructure. At this time of this writing we are using a system called Xero to facilitate time tracking, but that may change in the future.
+Our time tracking system is a critical part of the quorum’s operational infrastructure. At the time of this writing we are using a system called Xero to facilitate time tracking, but that may change in the future.
 
 Regardless of the implementation, the time tracking system is a key tool which allows all members to track time which they spend working on internal and external projects, as well as time they spend in ways which are related to the quorum but not necessarily linked to specific projects.
 
