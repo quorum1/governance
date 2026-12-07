@@ -4,13 +4,13 @@
 
 ### Section 1.01: Name and Status
 
-The legal name of the organization is Quorum One, LLC (referred to in these Rules and Regulations as the “Collective"). The organization is commonly referred to as "Quorum1".
+The legal name of the organization is Quorum One, LLC (referred to in these Rules and Regulations as the “Collective”). The organization is commonly referred to as "Quorum1".
 
 ### Section 1.02: Nondiscrimination
 
 The Collective shall not arbitrarily discriminate on the basis of race, nationality, religion, age, gender, sexual orientation, disability, political affiliation, or otherwise.
 
-## Section 2. Membership
+## Section 2: Membership
 
 ### Section 2.01: Membership Levels
 
@@ -67,7 +67,7 @@ The org structure is defined here: [Quorum1 Structure](./structure.md).
 
 ## Section 5: Contract Signatory Authority
 
-While the Collective is in Informal Governance Structure only the [Quorum1 Signatories](./glossary.md#quorum1-signatories) are able to bind the Collective legally.
+While the Collective is in Informal Governance Structure, only the [Quorum1 Signatories](./glossary.md#quorum1-signatories) are able to bind the Collective legally.
 
 ## Section 6: Financial Model
 
